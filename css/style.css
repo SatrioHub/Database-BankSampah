@@ -1,0 +1,220 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 30px;
+    background: url('bg_sampah.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* overlay */
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: -1;
+}
+
+/* ===== JUDUL FULL HEADER ===== */
+.judul-utama{
+    width: 100%;
+    background: white;
+    padding: 18px 0;
+    position: relative;
+    top: -30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.judul-utama h2{
+    margin: 0;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* ===== WRAPPER BUTTON ===== */
+.btn-wrapper{
+    width: 85%;
+    margin: 10px auto 20px auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* tombol link */
+a{
+    text-decoration: none;
+    padding: 8px 14px;
+    background: #3498db;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+a:hover{
+    background: #21618c;
+}
+
+/* tombol tambah */
+.btn-tambah{
+    background: #27ae60;
+}
+
+.btn-tambah:hover{
+    background: #1e8449;
+}
+
+/* ===== SEARCH BAR ===== */
+.search-form{
+    width: 85%;
+    margin: 10px auto 20px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-form input{
+    width: 300px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.search-form button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #2c3e50;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-form button:hover{
+    background: #1a252f;
+}
+
+/* ===== TABLE ===== */
+table{
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 85%;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th{
+    background: #2c3e50;
+    color: white;
+}
+
+th, td{
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background: #f2f2f2;
+}
+
+/* ===== STATISTIK ===== */
+.stat-container{
+    width: 85%;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stat-box{
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    text-align: center;
+    min-width: 250px;
+}
+
+.stat-box h3{
+    margin: 0;
+    color: #2c3e50;
+}
+
+/* ===== FORM (TAMBAH + EDIT UPGRADE FIX) ===== */
+.form-container{
+    width: 40%;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.form-title{
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    margin: -45px auto 20px auto;
+    width: 70%;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.form-title h2{
+    margin: 0;
+    color: #2c3e50;
+}
+
+.form-container input{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-container input:focus{
+    border-color: #27ae60;
+    box-shadow: 0 0 5px rgba(39,174,96,0.4);
+}
+
+.form-container button{
+    width: 100%;
+    padding: 12px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.form-container button:hover{
+    background: #1e8449;
+}
+
+/* responsive */
+@media (max-width: 768px){
+    table{
+        width: 95%;
+    }
+
+    .search-form input{
+        width: 200px;
+    }
+
+    .form-container{
+        width: 90%;
+    }
+}
